@@ -1,5 +1,6 @@
-**I have used AI tools.**
-This app is a submission for flutter developer assignment by nestafar.
+I am confident with codebase and patched some features and minor details, **I have used AI tools.**
+
+Submission for flutter developer assignment by nestafar. 
 
 screenrecording: https://drive.google.com/file/d/1uguzKZA_46cgkKMw-6huC0xUTdVsV9CZ/view?usp=drive_link
 
