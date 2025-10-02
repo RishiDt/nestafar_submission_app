@@ -4,7 +4,7 @@ Submission for flutter developer assignment by nestafar.
 
 screenrecording: https://drive.google.com/file/d/1uguzKZA_46cgkKMw-6huC0xUTdVsV9CZ/view?usp=drive_link
 
-**contact**: 9595092018/whatsapp+call
+**contact: 9595092018/whatsapp+call**
 
 resume(updated): https://drive.google.com/file/d/1prTHF1XPb3zanlV0gwRyqFUG9KxFfHuR/view?usp=sharing
 
