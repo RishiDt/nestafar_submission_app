@@ -1,0 +1,1 @@
+ C:\\Users\\Rishi\\Desktop\\FlutterProjects\\nestafar\\flutter_application_1\\.dart_tool\\flutter_build\\8944a8c95c2533237bd6b457bdc553d4\\native_assets.yaml: 
